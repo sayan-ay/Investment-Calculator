@@ -47,6 +47,20 @@ npm install
 npm run dev
 ```
 
+4.Open your browser and navigate to http://localhost:5173 (or the port shown in the terminal).
+
+Build for Production
+
+```bash
+npm run build
+```
+
+Preview Production Build
+
+```bash
+npm run preview
+```
+
 ## 📖 Usage
 
 1. **Current Investment**: Enter your initial investment amount
