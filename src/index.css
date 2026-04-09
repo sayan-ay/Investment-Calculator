@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  @apply bg-[#303b37];
+}
+
+.input {
+  @apply bg-transparent border border-white rounded-md  p-1 pr-3 focus:outline-none;
+}
